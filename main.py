@@ -1,7 +1,7 @@
 import os
 from bisect import*
 i=os.listdir('/input')[0]
-a=map(int,open('/input/'+i,'rb').read().split());n=lambda:next(a)
+a=map(int,open('/input/'+i).read().split());n=lambda:next(a)
 o=[]
 for _ in range(n()):
  t=[]
